@@ -9,6 +9,8 @@ A Python Tkinter GUI application for managing SSH connections and executing comm
 
 **[Open the interactive demo](demo.html)** ([live](https://esanacore.github.io/SSH_DeviceManager/)) — a single-file simulation of the interface: the connection panel, the `sections.json`-driven action buttons, the terminal output pane, and all 18 themes. It opens straight from a clone; no Python, no device, no network. Nothing on the page contacts a host, and it says so in the interface.
 
+**[See the plate](docs/drawings/plate.svg)** — one page that draws the application's main parts and the path a command takes through them, with a [numbered key](docs/drawings/README.md).
+
 ## Project Structure
 
 ```
@@ -163,7 +165,7 @@ Test documentation:
 
 ## Constitution workflow
 
-This repository adopts Eric's Engineering Constitution through the pinned `constitution/` submodule. The current branch pins the submodule to Constitution `1.56.0` on `main` and includes local guardrails for Constitution version checks, compliance checks, declared-test runs, documentation-freshness checks, secrets sweeps, OTS inventory cross-checks, environment-contract checks, architecture checks, Dependabot submodule updates, pre-commit, Aider, Continue, Goose, Solon, and devcontainers.
+This repository adopts Eric's Engineering Constitution through the pinned `constitution/` submodule. The current branch pins the submodule to Constitution `1.57.0` on `main` and includes local guardrails for Constitution version checks, compliance checks, declared-test runs, documentation-freshness checks, secrets sweeps, OTS inventory cross-checks, environment-contract checks, architecture checks, Dependabot submodule updates, pre-commit, Aider, Continue, Goose, Solon, and devcontainers.
 
 Start with:
 

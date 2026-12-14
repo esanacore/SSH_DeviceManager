@@ -6,6 +6,7 @@ All notable changes to the SSH_DeviceManager project will be documented in this 
 
 ### Added
 - **Demo page published**: `.github/workflows/demo-pages.yml` publishes `demo.html` (and nothing else from the repository) to GitHub Pages at https://esanacore.github.io/SSH_DeviceManager/ whenever the page changes; the README links the live copy.
+- **Plate**: `docs/drawings/plate.svg` draws the application's main parts and the path of a command in the manner of an antique patent drawing, with a numbered key in `docs/drawings/README.md`; the README links it, and every agent instruction file now carries the "keep the drawings current" rule (Engineering Constitution 1.57.0, ADR-0008).
 
 ### Changed
 - **Agent instructions keep the demo page current**: every agent instruction file (Claude, Codex/AGENTS, Copilot, Cursor, Continue, Aider, Goose, OpenHands, Antigravity, Solon, and the shared rules files) now says that a change to user-facing behavior updates `demo.html` in the same change, matching Engineering Constitution 1.52.0 (`constitution/DOCUMENTATION.md`, "Demo Page").
